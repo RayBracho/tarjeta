@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raynes Bracho | Analista de Datos Senior</title>
+    <!-- Importación de fuente profesional -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #0f172a;
+            --secondary-bg: #1e293b;
+            --accent-color: #06b6d4;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --card-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: var(--secondary-bg);
+            width: 100%;
+            max-width: 380px;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header-banner {
+            height: 120px;
+            background: linear-gradient(135deg, #0e1729 0%, #0891b2 100%);
+            width: 100%;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-top: -75px;
+            padding: 0 20px 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 45px;
+            border: 6px solid var(--secondary-bg);
+            object-fit: cover;
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.6);
+            background-color: #334155;
+        }
+
+        h1 {
+            margin: 18px 0 5px;
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .title-tag {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .contact-grid {
+            padding: 0 25px 10px;
+            display: grid;
+            gap: 12px;
+        }
+
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 14px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .contact-btn:hover {
+            background: rgba(6, 182, 212, 0.12);
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+        }
+
+        .icon-box {
+            width: 38px;
+            height: 38px;
+            background: rgba(6, 182, 212, 0.1);
+            border-radius: 12px;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .contact-info-text span {
+            display: block;
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .contact-info-text strong {
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .vcard-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: calc(100% - 50px);
+            margin: 20px auto 30px;
+            background: var(--accent-color);
+            color: var(--primary-bg);
+            padding: 18px;
+            border-radius: 22px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+            transition: transform 0.2s;
+        }
+
+        .vcard-btn:active { transform: scale(0.95); }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header-banner"></div>
+        
+        <div class="profile-section">
+            <div class="profile-img-wrapper">
+                <!-- Imagen de perfil -->
+                <img src="https://lh3.googleusercontent.com/d/1GczOKm6U_f7GqE7qZ9zWk5_O-U8u8z" alt="Raynes Bracho" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=Raynes+Bracho&background=06b6d4&color=0f172a&size=250&bold=true'">
+            </div>
+            <h1>Raynes Bracho</h1>
+            <span class="title-tag">Analista de Datos Senior</span>
+        </div>
+
+        <div class="contact-grid">
+            <!-- WHATSAPP -->
+            <a href="https://wa.me/584242461286" class="contact-btn">
+                <div class="icon-box">WA</div>
+                <div class="contact-info-text">
+                    <span>WhatsApp</span>
+                    <strong>+58 424-2461286</strong>
+                </div>
+            </a>
+
+            <!-- LINKEDIN -->
+            <a href="https://linkedin.com/in/raynesbracho" class="contact-btn">
+                <div class="icon-box">IN</div>
+                <div class="contact-info-text">
+                    <span>LinkedIn</span>
+                    <strong>/in/raynesbracho</strong>
+                </div>
+            </a>
+
+            <!-- CORREO -->
+            <a href="mailto:brachoraynes@gmail.com" class="contact-btn">
+                <div class="icon-box">@</div>
+                <div class="contact-info-text">
+                    <span>Correo Electrónico</span>
+                    <strong>brachoraynes@gmail.com</strong>
+                </div>
+            </a>
+        </div>
+
+        <button class="vcard-btn" onclick="downloadVCard()">
+            GUARDAR CONTACTO
+        </button>
+
+        <div class="footer">
+            ANÁLISIS • ESTRATEGIA • RESULTADOS
+        </div>
+    </div>
+
+    <script>
+        function downloadVCard() {
+            const vcard = `BEGIN:VCARD
+VERSION:3.0
+FN:Raynes Bracho
+ORG:Analista de Datos Senior
+TEL;TYPE=CELL:+584242461286
+EMAIL:brachoraynes@gmail.com
+URL:https://linkedin.com/in/raynesbracho
+TITLE:Analista de Datos Senior
+END:VCARD`;
+
+            const blob = new Blob([vcard], { type: 'text/vcard' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Raynes_Bracho.vcf';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
